@@ -1,0 +1,6 @@
+<?php
+
+$a = true;
+$b = false;
+
+$c = $a && $b;
