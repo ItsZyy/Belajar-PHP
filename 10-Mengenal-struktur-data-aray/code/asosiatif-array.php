@@ -1,0 +1,22 @@
+<?php
+// membuat array asosiatif
+$artikel = [
+    "judul" => "Belajar Pemrograman PHP",
+    "penulis" => "petanikode",
+    "view" => 128
+];
+
+// mencetak isi array asosiatif
+echo "<h2>".$artikel["judul"]."</h2>";
+echo "<p>oleh: ".$artikel["penulis"]."</p>";
+echo "<p>View: ".$artikel["view"]."</p>";
+
+echo "<hr>";
+
+$email["subjek"] = "Apa Kabar?";
+$email["pengirim"] = "dian@petanikode.com";
+$email["isi"] = "Apa kabar? sudah lama tidak berjumpa";
+
+echo "<pre>";
+print_r($email);
+echo "</pre>";
